@@ -4,13 +4,11 @@
 
 # 无双大蛇 ChronicleS
 
-### —— 跨越十余年的全剧情事典，一场群雄并起的沉浸式叙事之旅
+**无双大蛇剧情网・全剧情收录・四语言支持・沉浸式阅读体验**
 
-[![Version](https://img.shields.io/badge/version-v1.7-gold?style=flat-square)]()
-[![Platform](https://img.shields.io/badge/platform-GitHub%20Pages-blue?style=flat-square)]()
-[![Languages](https://img.shields.io/badge/languages-4-green?style=flat-square)]()
-
-**全剧情收录 · 四语言支持 · 沉浸式阅读体验**
+[![版本](https://img.shields.io/badge/版本-v1.7-gold?style=flat-square)]()
+[![平台](https://img.shields.io/badge/平台-GitHub%20Pages-blue?style=flat-square)]()
+[![语言](https://img.shields.io/badge/语言-4-green?style=flat-square)]()
 
 </div>
 
